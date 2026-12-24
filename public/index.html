@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Download Instagram media you own or are authorized to save with InstaDownload." />
+  <meta name="theme-color" content="#10111b" />
+  <title>InstaDownload — Save your Instagram media</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar wrap">
+    <a class="brand" href="/" aria-label="InstaDownload home"><span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r="1"/></svg></span><span>Insta<span class="brand-accent">Download</span></span></a>
+    <nav><a href="#how">How it works</a><a href="#faq">FAQ</a><a class="nav-pill" href="#downloader">Get started <span>↗</span></a></nav>
+  </header>
+  <main>
+    <section class="hero wrap" id="downloader">
+      <div class="eyebrow"><span class="live-dot"></span> YOUR MEDIA. YOUR DOWNLOADS.</div>
+      <h1>Save the moments<br>that <span class="gradient-text">matter.</span></h1>
+      <p class="hero-copy">A simple way to save Instagram photos, videos and Reels from an account you’re authorized to access.</p>
+      <div class="download-card">
+        <label for="post-url">Paste an Instagram post link</label>
+        <div class="input-row"><span class="link-icon">↗</span><input id="post-url" type="url" placeholder="https://www.instagram.com/reel/..." autocomplete="url"><button id="download-btn"><span>Find media</span><b>→</b></button></div>
+        <div class="card-foot"><span><svg viewBox="0 0 16 16"><path d="M4 7V5a4 4 0 0 1 8 0v2M3 7h10v7H3z"/></svg> Private & secure processing</span><span>Instagram links only</span></div>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+        <div id="results" class="results" hidden></div>
+      </div>
+      <div class="supported"><span>SUPPORTED LINK TYPES</span><div><b>▣</b> Photos <i></i><b>▶</b> Reels & videos <i></i><b>▤</b> Carousels</div></div>
+      <div class="hero-orbit orbit-a"></div><div class="hero-orbit orbit-b"></div>
+    </section>
+    <section class="trust wrap"><div><span class="trust-icon">✦</span><p><b>Made for simplicity</b><small>Paste a link and find your media.</small></p></div><div><span class="trust-icon">⌁</span><p><b>Authorized access only</b><small>Works with media returned by Meta for the connected account.</small></p></div><div><span class="trust-icon">↓</span><p><b>Direct downloads</b><small>Save supported files to your device.</small></p></div></section>
+    <section class="how wrap" id="how"><div class="section-kicker">THREE SIMPLE STEPS</div><h2>From link to <span class="gradient-text">saved.</span></h2><div class="steps"><article><span class="step-number">01</span><div class="step-icon">⌁</div><h3>Copy the link</h3><p>Open an Instagram post or Reel you own or have permission to save, then copy its link.</p></article><article><span class="step-number">02</span><div class="step-icon">↳</div><h3>Paste it here</h3><p>Paste the link into the box above. InstaDownload checks the connected account’s authorized media.</p></article><article><span class="step-number">03</span><div class="step-icon">↓</div><h3>Save your media</h3><p>Choose an available file and download it directly to your device.</p></article></div></section>
+    <section class="notice wrap"><div class="notice-icon">ⓘ</div><div><b>Designed around permission and privacy</b><p>This starter uses Meta’s Instagram API to look up media from the Instagram Professional account configured by the site owner. It does not fetch arbitrary public posts, access private accounts, or bypass Instagram restrictions. Only download content you own or are authorized to save.</p></div></section>
+    <section class="faq wrap" id="faq"><div class="section-kicker">GOOD TO KNOW</div><h2>Frequently asked <span class="gradient-text">questions.</span></h2><details><summary>Can I download any public Instagram post?</summary><p>No. The official API is not a general-purpose downloader for arbitrary public Instagram URLs. This version finds matching media only in the connected account’s authorized media.</p></details><details><summary>Why does my link say “not found”?</summary><p>The post may not belong to the connected account, may be outside the API’s available media, or may not expose a downloadable media URL. Check that your Meta app and account permissions are configured correctly.</p></details><details><summary>Does InstaDownload store my videos?</summary><p>This starter does not save media to a database or server. It requests media metadata from Meta and provides the returned media URL as a download link. Meta’s own API and hosting terms still apply.</p></details></section>
+  </main>
+  <footer class="footer"><div class="wrap footer-inner"><a class="brand" href="/"><span class="brand-mark"><svg viewBox="0 0 24 24"><path d="M7 3h10a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V7a4 4 0 0 1 4-4Z"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.7" r="1"/></svg></span><span>Insta<span class="brand-accent">Download</span></span></a><span>© <span id="year"></span> InstaDownload. Use responsibly.</span><a href="mailto:hello@example.com">Contact</a></div></footer>
+  <script src="/app.js" defer></script>
+</body></html>
